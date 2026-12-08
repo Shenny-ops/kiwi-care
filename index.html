@@ -106,7 +106,7 @@ button,input,a{font:inherit;color:inherit}
 </style>
 <div class="app">
 <aside class="side">
-  <div class="brand"><img src="img/og.jpg?v=2" alt="Kiwi 的大頭照" width="46" height="46"><div class="bt"><b>Kiwi Care</b><small>Kiwi 的生活照顧手冊</small></div><div class="lang" role="group" aria-label="語言 Language"><button type="button" data-l="zh" aria-pressed="false">中</button><button type="button" data-l="en" aria-pressed="true">EN</button></div></div>
+  <div class="brand"><img src="img/avatar.jpg?v=1" alt="Kiwi 的大頭照" width="46" height="46"><div class="bt"><b>Kiwi Care</b><small>Kiwi 的生活照顧手冊</small></div><div class="lang" role="group" aria-label="語言 Language"><button type="button" data-l="zh" aria-pressed="false">中</button><button type="button" data-l="en" aria-pressed="true">EN</button></div></div>
   <div class="navwrap">
     <div><p class="navlbl">認識 Kiwi</p><nav class="nav">
       <a href="#home" data-p="home"><svg class="ico"><use href="#i-home"/></svg>首頁</a>
@@ -155,7 +155,7 @@ button,input,a{font:inherit;color:inherit}
 <style>
 .hero{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center}
 .hero figure{margin:0;position:relative}
-.hero figure img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:24px;display:block}
+.hero figure img{width:100%;height:auto;aspect-ratio:781/886;object-fit:cover;border-radius:24px;display:block}
 .hero figcaption{position:absolute;left:14px;bottom:14px;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(6px);border-radius:12px;padding:6px 12px;font-size:13px;color:var(--sub)}
 .hello{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:20px;color:var(--sage);margin:0}
 .hero h2{font-size:clamp(32px,4vw,44px);margin:2px 0 12px}
@@ -172,7 +172,7 @@ button,input,a{font:inherit;color:inherit}
 .likes li::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--oat);margin:0 10px 3px 0;box-shadow:0 0 0 2px var(--sage) inset}
 .likes .t{color:var(--sub);font-size:14px;margin:10px 0 0}
 .likes .tbd{color:var(--sub)}
-.gal{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr);gap:14px}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .gal img{width:100%;height:260px;object-fit:cover;border-radius:18px;display:block}
 .quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .quick a{display:flex;flex-direction:column;gap:6px;padding:18px 20px;border-radius:18px;border:1px solid var(--line);text-decoration:none;background:var(--paper);transition:border-color .2s,transform .2s}
@@ -182,11 +182,11 @@ button,input,a{font:inherit;color:inherit}
 .quick a span{color:var(--sub);font-size:14px}
 .quick a .ico{color:var(--sage)}
 .quick a.sos .ico{color:var(--red)}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.hero figure img{aspect-ratio:1;max-height:360px}.likes,.quick{grid-template-columns:1fr}.likes>div+div{border-left:0;border-top:1px solid var(--line)}.gal img{height:200px}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero figure img{aspect-ratio:1;max-height:360px}.likes,.quick{grid-template-columns:1fr}.likes>div+div{border-left:0;border-top:1px solid var(--line)}.gal img{height:150px}}
 </style>
 <section class="page" id="p-home" data-t="首頁">
   <div class="hero">
-    <figure><img src="img/kiwi-1.jpg?v=1" alt="Kiwi 坐在紙箱上歪頭看鏡頭" width="688" height="1000"><figcaption>最愛的紙箱</figcaption></figure>
+    <figure><img src="img/kiwi-4.jpg?v=1" alt="Kiwi 趴在貓跳台的透明碗裡" width="781" height="886"><figcaption>在貓跳台上</figcaption></figure>
     <div>
       <p class="hello">Hello, I'm Kiwi</p>
       <h2>我是 Kiwi</h2>
@@ -260,7 +260,7 @@ button,input,a{font:inherit;color:inherit}
 
   <div class="sec"><div class="soft warm"><svg class="ico"><use href="#i-alert"/></svg><p><b>塑膠袋請收好</b>我咬下來的碎片如果吞進去，可能卡在腸子裡，嚴重要開刀。用完的袋子請收進抽屜或綁好丟掉。想讓我玩沙沙聲，可以揉一團紙，或給我剪掉提把的紙袋。筷子套陪我玩可以，玩完收起來，別讓我吃下去。</p></div></div>
 
-  <div class="sec gal"><img src="img/kiwi-2.jpg?v=1" alt="Kiwi 坐在貓隧道和貓抓柱前" width="750" height="1000" loading="lazy"><img src="img/kiwi-3.jpg?v=1" alt="Kiwi 側躺在地毯上" width="1000" height="750" loading="lazy"></div>
+  <div class="sec gal"><img src="img/kiwi-1.jpg?v=1" alt="Kiwi 坐在紙箱上歪頭看鏡頭" width="688" height="1000" loading="lazy"><img src="img/kiwi-2.jpg?v=1" alt="Kiwi 坐在貓隧道和貓抓柱前" width="750" height="1000" loading="lazy"><img src="img/kiwi-3.jpg?v=1" alt="Kiwi 側躺在地毯上" width="1000" height="750" loading="lazy"></div>
 
   <div class="sec">
     <h3><svg class="ico"><use href="#i-arrow"/></svg>常用頁面</h3>
@@ -691,7 +691,7 @@ const EN={
 'Kiwi 的生活照顧手冊':'Kiwi’s care book','認識 Kiwi':'Meet Kiwi','隨手查':'Quick look-up','需要幫忙時':'When you need help',
 '首頁':'Home','照顧指南':'Care guide','食物安全查詢':'Food check','貓咪肢體語言':'Body language','撫摸指南':'Petting guide','緊急狀況與醫院':'Emergency & vet',
 '牠不是不愛你，只是想用貓的方式。慢慢眨個眼，牠就懂了。':'Kiwi isn’t ignoring you — he just loves you the cat way. Give him a slow blink, and he’ll understand.',
-'最愛的紙箱':'My favorite box','Hello, I\'m Kiwi':'A care book for my family','我是 Kiwi':'Hi, I’m Kiwi',
+'在貓跳台上':'On my cat tree','Kiwi 趴在貓跳台的透明碗裡':'Kiwi lounging in the clear bowl of his cat tree','Hello, I\'m Kiwi':'A care book for my family','我是 Kiwi':'Hi, I’m Kiwi',
 '一隻綠眼睛的虎斑貓。這本手冊寫給照顧我的家人，記下我喜歡的方式，也記下要小心的事。謝謝你們疼愛我❤️ 我也很愛你們！':'A green-eyed tabby. This little book is for the family who looks after me — the way I like things, and the things to be careful about. Thank you for loving me ❤️ I love you too!',
 '年齡':'Age','生日':'Birthday','2024 年 7 月':'July 2024','來我們家':'Joined our family','花色':'Coat','棕色虎斑，綠眼睛':'Brown tabby, green eyes','個性':'Personality','剛睡醒、你剛回家時最愛撒嬌':'Extra cuddly right after waking up and when you get home',
 '我的喜好':'My favorites','照著我喜歡的方式相處，我會更親近你。':'Do things my way, and I’ll come closer to you.',
