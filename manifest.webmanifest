@@ -1,0 +1,13 @@
+{
+  "name": "Kiwi Care",
+  "short_name": "Kiwi Care",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8F7F3",
+  "theme_color": "#F0EDE5",
+  "icons": [
+    { "src": "img/icon-192.png?v=1", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512.png?v=1", "sizes": "512x512", "type": "image/png" }
+  ]
+}
